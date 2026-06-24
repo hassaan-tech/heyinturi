@@ -25,21 +25,19 @@ export default function SolutionSection() {
         </div>
 
         {/* Image collage */}
-         <div className="relative flex w-full max-w-md flex-1 items-center justify-center py-6 lg:max-w-[588px] lg:py-0">
-                <div className="relative h-[420px] w-[320px] sm:h-[520px] sm:w-[400px] lg:h-[602px] lg:w-[455px]">
-                  <ImagePlaceholder
-                    src="solve-phone-mockup.png"
-                    alt="HeyInturi app showing an AR hairstyle before-and-after comparison on a phone"
-                    width={455}
-                    height={602}
-                    fill
-                    className="rounded-[24px] object-contain"
-                    priority
-                  />
-        
-                 
-                </div>
-              </div>
+      <div className="relative flex w-full max-w-md flex-1 items-center justify-center py-6 lg:max-w-[760px] lg:py-0">
+  <div className="relative h-[420px] w-[320px] sm:h-[520px] sm:w-[400px] lg:h-[780px] lg:w-[590px]">
+    <ImagePlaceholder
+      src="solve-phone-mockup.png"
+      alt="HeyInturi app showing an AR hairstyle before-and-after comparison on a phone"
+      width={590}
+      height={780}
+      fill
+      className="rounded-[24px] object-contain"
+      priority
+    />
+  </div>
+</div>
       </div>
     </section>
   );

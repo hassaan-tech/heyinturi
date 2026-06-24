@@ -30,10 +30,5 @@ Thumbs.db
 .vercel/
 
 # large media files
-public/assets/*.mp4
-public/assets/*.mov
-public/assets/*.webm
-# large media files
-public/assets/*.mp4
 public/assets/*.mov
 public/assets/*.webm
